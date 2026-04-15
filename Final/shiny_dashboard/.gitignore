@@ -1,0 +1,18 @@
+# R
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+
+# Credentials - NEVER commit these!
+greentech-bq.json
+*.json
+!requirements.R
+
+# Shiny
+rsconnect/
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
